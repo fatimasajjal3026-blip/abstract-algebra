@@ -9,12 +9,12 @@ from groq_service import ask_groq
 
 # ================= PAGE CONFIG =================
 st.set_page_config(
-    page_title="Linear Algebra AI Agent",
+    page_title="Abstract Algebra AI Agent",
     page_icon="📘",
     layout="wide"
 )
 
-st.title("📘 Linear Algebra AI Question Generator")
+st.title("📘 Abstract Algebra AI Question Generator")
 
 # ================= SIDEBAR MODE SELECTION =================
 st.sidebar.title("⚙️ Generation Mode")
