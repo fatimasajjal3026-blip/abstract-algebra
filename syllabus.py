@@ -1,7 +1,7 @@
 # syllabus.py
 
 books = {
-    "Linear Algebra Book": {
+    "Abstract Algebra Book": {
 
         "Sets and Relations": [
             "Sets",
